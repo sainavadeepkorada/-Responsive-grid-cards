@@ -1,0 +1,69 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    background-color: #151320;
+    height: 100vh;
+    display: grid;
+    place-items: center;
+    font-family: Poppins, sans-serif;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    padding: 20px;
+    grid-gap: 40px;
+}
+.card{
+    background-color: #1c1b29;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.18);
+
+}
+.container{
+    position: relative;
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+}
+img{
+    width: 100%;
+    display: block;
+    border-radius: 20px 20px 0 0;
+}
+.container::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    height: 100%;
+    width: 100%;
+    border-radius: 20px 20px 0 0;
+    opacity: 0.7;
+}
+.card1 .container::after{
+    background-image: linear-gradient(135deg, #ff6b6b, #131212);
+}
+.card2 .container::after{
+    background-image: linear-gradient(135deg, #6bff6b, #131212);
+}
+.card3 .container::after{
+    background-image: linear-gradient(135deg, #6b6bff, #131212);
+}
+.details{
+    padding: 20px 10px;
+}
+.details>h3{
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 18px;
+    margin: 10px 0 15px 0;
+}
+.details>p{
+    color: #a0a0a0;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 30px;
+}
